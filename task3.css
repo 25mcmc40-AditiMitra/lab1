@@ -1,0 +1,83 @@
+/* General reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Fixed Header */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Fixed Footer */
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Scrollable Gallery */
+.gallery {
+    margin-top: 80px;     
+    margin-bottom: 60px;  
+    padding: 20px;
+
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Product Card (BOX MODEL) */
+.card {
+    width: 250px;
+
+    padding: 15px;        /* box model */
+    border: 2px solid #ccc;
+    margin: 10px;
+
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    background-color: #fff;
+
+    position: relative;   
+}
+
+/* Image Container */
+.image-box {
+    position: relative;
+}
+
+/* Product Image */
+.image-box img {
+    width: 100%;
+    display: block;
+}
+
+/* Overlay Effect */
+.overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    text-align: center;
+    padding: 10px;
+
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+/* Show overlay on hover */
+.image-box:hover .overlay {
+    opacity: 1;
+}
