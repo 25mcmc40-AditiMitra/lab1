@@ -1,0 +1,97 @@
+/* Global styles */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: black;
+    color: #333;
+}
+
+/* Header */
+.header {
+    background-color: black;
+    font-size: x-small;
+    color: white;
+    text-align: center;
+    padding: 5px 5px;
+}
+
+.highlight {
+    color: #facc15;
+    font-weight: 600;
+}
+
+.ImageArea{
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+.ImageArea img {
+    width: 100%;
+    max-height: 400px;   /* decrease this value */
+    object-fit: cover;
+}
+
+.ImageText {
+    position: absolute;      
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+}
+
+.img2{
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+
+.img2 img {
+    width: 100%;
+    max-height: 400px;   /* decrease this value */
+    object-fit: cover;
+}
+
+
+/* Main container */
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Blog post */
+.post {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.post h2 {
+    color: #4f46e5;
+}
+
+.date {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #e5e7eb;
+    font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 1.5rem;
+    }
+
+    .post {
+        padding: 15px;
+    }
+}
